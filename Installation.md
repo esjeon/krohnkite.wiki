@@ -1,6 +1,27 @@
 >
-> **NOTE**: Please [enable configuration](#enabling-user-configuration) after installing for the best user experience
+> **NOTE**: Please [enable configuration](#enable-script-configuration) after
+> installing the script for the best user experience
 >
+
+Using KDE Add-On Installer
+--------------------------
+
+KDE provides a built-in manager for various KDE extensions, which supports
+downloading from KDE store.
+
+![KWin Script Dialog](image/addon-installer-button.png)
+![KDE Add-On Installer](image/addon-installer.png)
+
+ 1. Open `System Settings` > `Window Management` > `KWin Scripts`
+    * Alternatively, you can type "KWin Script" into Application Launcher or
+      KRunner(Alt-F2) to directly open the dialog
+ 2. Click `Get New Scripts...` button to open the add-on installer
+ 3. Search "krohnkite", and wait for search result
+ 4. Click `Install` (or `Update`)
+
+If you're upgrading Krohnkite, you will have to re-login or restart KWin to
+clean up its internal script cache.
+
 
 Through .kwinscript package file
 --------------------------------
@@ -9,13 +30,13 @@ You can obtain `krohnkite-*.kwinscript` package file from [KDE store page][],
 or by compiling. This file can be installed through *KWin Scripts* dialog.
 
  1. Open `System Settings` > `Window Management` > `KWin Scripts`
-   * Alternatively, you can type "KWin Script" into Application Launcher or
-     KRunner(Alt-F2) to directly open the dialog.
+    * Alternatively, you can type "KWin Script" into Application Launcher or
+      KRunner(Alt-F2) to directly open the dialog
  2. Press `Install from File...` (or `Import KWin script...`) button.
  3. Select the package file, and press `Open`
 
-Krohnkite should be visible in the list of scripts. If you don't see it, try
-reopening the *KWin Scripts* dialog.
+Krohnkite should be visible in the list of scripts. If you don't, try reopening
+the *KWin Scripts* dialog.
 
 Alternatively, you can install the package through command-line:
 
@@ -59,7 +80,7 @@ Note that Krohnkite destroys itself cleanly once disabled, so no restart is
 required to deactivated it.
 
 
-Enabling User-Configuration
+Enable Script Configuration
 ---------------------------
 
 [It is reported][kwinconf] that a manual step is required to make KWin scripts
@@ -73,11 +94,11 @@ To enable configuration, you must run the following in command-line:
 After this, a configuration button should appear for Krohnkite in *KWin
 Scripts* dialog.
 
-![config button shown](img/conf.png)
+![config button appears](image/enable-config.png)
 
 **IMPORTANT**: Whenever Krohnkite settings are changed, you must restart the
 script:
-  1. On `KWin Scripts` dialog, untick Krohnkite
+  1. From `KWin Scripts` dialog, untick Krohnkite
   2. `Apply`
   3. tick Krohnkite
   4. `Apply`

@@ -35,3 +35,12 @@ System Requirement
  * **X11** (Wayland is not supported yet)
  * Working KDE environment running KWin
 
+
+[Installation]()
+----------------
+
+Krohnkite can be installed through **KDE Add-On Installer** and [KDE store][],
+or manually. For details, please consult the [Installation]() page.
+
+[KDE store]: https://store.kde.org/p/1281790/
+
