@@ -1,1 +1,37 @@
-Welcome to the krohnkite wiki!
+Kröhnkite 
+=========
+
+Kröhnkite is a dynamic tiling extension for KWin.
+
+Kröhnkite is mainly inspired by [dwm][] from suckless folks, and aims to
+provide rock solid stability while fully integrating into KWin.
+
+The name of the script is from mineral [Kröhnkite][wikipedia]; it starts with
+K and looks cool.
+
+[dwm]: https://dwm.suckless.org/
+[wikipedia]: https://en.wikipedia.org/wiki/Kr%C3%B6hnkite
+
+
+Features
+--------
+
+ * Automatic layout-based window tiling
+    - Dynamically tile windows, rather than manually placing each.
+    - Floating windows
+ * Fully integrates into KWin features, including:
+    - **Multi-screen**
+    - **Activities & Virtual desktop**
+    - Basic window management (minimize, fullscreen, switching, etc)
+ * Multiple Layout Support
+    - Tiling layout
+    - Monocle layout
+    - Desktop-friendly layouts (Spread, Stair)
+
+
+System Requirement
+------------------
+
+ * **X11** (Wayland is not supported yet)
+ * Working KDE environment running KWin
+
