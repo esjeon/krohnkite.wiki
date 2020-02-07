@@ -1,3 +1,6 @@
+>
+> **NOTE**: Please [enable configuration](#enabling-user-configuration) after installing for the best user experience
+>
 
 Through .kwinscript package file
 --------------------------------
