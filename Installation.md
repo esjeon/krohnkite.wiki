@@ -26,7 +26,8 @@ Through .kwinscript package file
 --------------------------------
 
 You can obtain `krohnkite-*.kwinscript` package file from [KDE store page][],
-or by compiling. This file can be installed through *KWin Scripts* dialog.
+[Github Releases pages][] or by compiling. This file can be installed through
+*KWin Scripts* dialog.
 
  1. Open `System Settings` > `Window Management` > `KWin Scripts`
     * Alternatively, you can type "KWin Script" into Application Launcher or
@@ -47,6 +48,7 @@ To uninstall the package:
     plasmapkg2 -t kwinscript -r krohnkite
 
 [KDE store page]: https://store.kde.org/p/1281790/
+[Github Releases pages]: https://github.com/esjeon/krohnkite/releases
 
 
 Installing from Git repository
