@@ -39,11 +39,12 @@ System Requirement
 [Installation][]
 ----------------
 
-Krohnkite can be installed through **KDE Add-On Installer** and [KDE store][],
-or manually. For details, please consult the [Installation][] page.
+Krohnkite can be installed through **KDE Add-On Installer**, [KDE store][],
+or manually. For more details, please consult the [Installation][] page.
 
 [KDE store]: https://store.kde.org/p/1281790/
 [Installation]: ./Installation
+
 
 [Basic Usage][]
 ---------------
@@ -52,3 +53,10 @@ Krohnkite behaviors simliar to other tiling window managers, with more emphasis
 on DWM-like behaviors. For more details, please read [Basic Usage][].
 
 [Basic Usage]: ./Basic%20Usage
+
+
+[Tips][]
+--------
+
+Some other topics you might be interested.
+
