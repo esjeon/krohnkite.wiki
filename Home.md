@@ -36,11 +36,11 @@ System Requirement
  * Working KDE environment running KWin
 
 
-[Installation]()
+[Installation][]
 ----------------
 
 Krohnkite can be installed through **KDE Add-On Installer** and [KDE store][],
-or manually. For details, please consult the [Installation]() page.
+or manually. For details, please consult the [Installation][] page.
 
 [KDE store]: https://store.kde.org/p/1281790/
-
+[Installation]: ./Installation
