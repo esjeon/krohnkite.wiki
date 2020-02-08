@@ -55,8 +55,15 @@ on DWM-like behaviors. For more details, please read [Basic Usage][].
 [Basic Usage]: ./Basic%20Usage
 
 
-[Tips][]
---------
+[Layouts](Layouts)
+-----------------
+
+Krohnkite is layout-based tiling WM, so it's imperative to understand layouts
+and their cons and pros.
+
+
+[Tips](Tips)
+------------
 
 Some other topics you might be interested.
 
