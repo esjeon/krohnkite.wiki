@@ -9,8 +9,7 @@ Using KDE Add-On Installer
 KDE provides a built-in manager for various KDE extensions, which supports
 downloading from KDE store.
 
-![KWin Script Dialog](image/addon-installer-button.png)
-![KDE Add-On Installer](image/addon-installer.png)
+![Add-on Installer](image/addon-installer.png)
 
  1. Open `System Settings` > `Window Management` > `KWin Scripts`
     * Alternatively, you can type "KWin Script" into Application Launcher or
