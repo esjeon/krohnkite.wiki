@@ -16,6 +16,7 @@ Following tools are used by the author of the script:
    configuration dialog.
  * TSLint
 
+
 Debugging the script
 --------------------
 
@@ -30,4 +31,20 @@ To see the debug print,
 If more information is needed than currently provided, you can insert calls to
 `console.log` from anywhere in the source code - either in Typescript code or
 the generated Javascript code.
+
+
+Useful Development Resources
+----------------------------
+
+ * [KWin Scripting Tutorial](https://techbase.kde.org/Development/Tutorials/KWin/Scripting)
+ * [KWin Scripting API 4.9 Reference](https://techbase.kde.org/Development/Tutorials/KWin/Scripting/API_4.9)
+ * KDE API Reference
+    - [KWin::Workspace Class](https://api.kde.org/4.x-api/kde-workspace-apidocs/kwin/html/classKWin_1_1Workspace.html)
+    - [KWin::Toplevel Class](https://api.kde.org/4.x-api/kde-workspace-apidocs/kwin/html/classKWin_1_1Toplevel.html)
+    - [KWin::Client Class](https://api.kde.org/4.x-api/kde-workspace-apidocs/kwin/html/classKWin_1_1Client.html)
+ * Adding configuration dialog
+    - [Development/Tutorials/Plasma/JavaScript/ConfigDialog](https://techbase.kde.org/Development/Tutorials/Plasma/JavaScript/ConfigDialog)
+    - [Development/Tutorials/Using KConfig XT](https://techbase.kde.org/Development/Tutorials/Using_KConfig_XT)
+ * `*.ui` files can be edited with [Qt Designer](http://doc.qt.io/qt-5/qtdesigner-manual.html).
+   It's very straight-forward, if you're used to UI programming.
 
