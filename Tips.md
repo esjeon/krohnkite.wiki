@@ -32,8 +32,14 @@ window decoration, using its window-sepecific rules.
 
  3. Click `Window-Specific Overrides` tab > `Add` button
  4. Enter the followings, and press `Ok`:
-    - `Regular expression to match`: `.*`
-    - Tick `Hide window title bar`
+   - Tick `Hide window title bar` 
+   - `Regular expression to match`: `.*`
+   
+   or
+   - if you only want to remove the title bar for one specific application then press the `Detect Window Properties` button, click with the crosshair cursor on the app where you want to remove the title bar and confirm `Use Window Class` with `OK`. This copies the right window class name into the 'regression expression to match'. After 'OK' the title bar for this application should be removed.
+    
+
+
 
 
 Changing Border Colors
