@@ -10,7 +10,7 @@ Tile layout splits the screen into two parts: *master*(left) and *stack*(right).
    can be placed in master, and the number can be adjusted w/ "Increase" and
    "Decrease" shortcuts. By default, the number = 1.
 
- * *stack* is where any non-master winodws are placed.
+ * *stack* is where any non-master windows are placed.
 
  * Use "Set Master" shortcut to easily move windows from stack to master.
 
